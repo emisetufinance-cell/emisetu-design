@@ -3,42 +3,64 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'"/>
+<meta name="referrer" content="strict-origin-when-cross-origin"/>
+<meta name="robots" content="noindex, nofollow"/>
 <title>EMISetu · Many EMIs, one simple payment</title>
+<meta name="description" content="EMISetu helps you bring personal loans, credit card dues and app loans together into one loan with one EMI and one due date. Check your EMI and enquire for free."/>
+<meta name="theme-color" content="#0B1A33"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="EMISetu"/>
+<meta property="og:title" content="EMISetu · Many EMIs, one simple payment"/>
+<meta property="og:description" content="EMISetu helps you bring personal loans, credit card dues and app loans together into one loan with one EMI and one due date. Check your EMI and enquire for free."/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
 <link rel="stylesheet" href="assets/app.css"/>
+<script src="assets/app.js" defer></script>
 </head>
 <body class="bg-white font-sans text-slate-800 antialiased">
-<!--active:home--><!--title:EMISetu · Many EMIs, one simple payment-->
-<div class="bg-navy-950 text-[13px] text-slate-300">
-  <div class="container-x flex h-10 items-center justify-between">
-    <p class="flex items-center gap-2"><svg class="h-4 w-4 text-gold-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 1.9 2.5 5v5c0 4.3 3.2 8.3 7.5 9.1 4.3-.8 7.5-4.8 7.5-9.1V5L10 1.9Zm3.4 6.3-4.2 4.6-2.6-2.4 1-1.1 1.5 1.4 3.2-3.5 1.1 1Z" clip-rule="evenodd"/></svg>EMISetu never asks for an upfront fee to approve a loan. Report anyone who does.</p>
+<a href="#main" class="skip-link">Skip to main content</a>
+<div role="region" aria-label="Safety notice" class="bg-navy-950 text-[13px] text-slate-300">
+  <div class="container-x flex min-h-10 items-center justify-between gap-4 py-2">
+    <p class="flex items-center gap-2"><svg aria-hidden="true" class="h-4 w-4 flex-none text-gold-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 1.9 2.5 5v5c0 4.3 3.2 8.3 7.5 9.1 4.3-.8 7.5-4.8 7.5-9.1V5L10 1.9Zm3.4 6.3-4.2 4.6-2.6-2.4 1-1.1 1.5 1.4 3.2-3.5 1.1 1Z" clip-rule="evenodd"/></svg>EMISetu never asks for an upfront fee to approve a loan. Report anyone who does.</p>
     <div class="hidden items-center gap-6 md:flex"><span>Call us: <span class="ph-dark">+91 XXXXX XXXXX</span></span><span>Mon–Sat, 10 AM – 7 PM</span></div>
   </div>
 </div>
 <header class="sticky top-0 z-30 border-b border-slate-200/70 bg-white/95 backdrop-blur">
   <div class="container-x flex h-[76px] items-center justify-between">
-    <a href="index.html" class="flex items-center gap-3"><span class="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-800 ring-1 ring-white/10">
-  <svg viewBox="0 0 40 40" class="h-7 w-7" fill="none" stroke-linecap="round">
+    <a href="index.html" class="flex items-center gap-3" aria-label="EMISetu home"><span aria-hidden="true" class="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-800 ring-1 ring-white/10">
+  <svg focusable="false" viewBox="0 0 40 40" class="h-7 w-7" fill="none" stroke-linecap="round">
     <path d="M6 10c7 0 9 10 16 10M6 16c6 0 8 4 16 4M6 24c6 0 8-4 16-4M6 30c7 0 9-10 16-10" stroke="#F0C35E" stroke-width="2.6"/>
     <path d="M22 20h9" stroke="#34D3A6" stroke-width="2.6"/><circle cx="33" cy="20" r="3" fill="#34D3A6"/>
   </svg>
 </span>
 <span class="font-display text-[22px] font-bold tracking-tight text-navy-900">EMISetu</span></a>
-    <nav class="hidden items-center gap-1 lg:flex">
-      <a href="index.html" class="nav-home rounded-lg px-4 py-2 text-[15px] font-semibold text-navy-900 bg-navy-50 hover:text-navy-900">Home</a>
+    <nav aria-label="Main" class="hidden items-center gap-1 lg:flex">
+      <a href="index.html" aria-current="page" class="nav-home rounded-lg px-4 py-2 text-[15px] font-semibold text-navy-900 bg-navy-50 hover:text-navy-900">Home</a>
       <a href="loans.html" class="nav-loans rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">Loans</a>
       <a href="emi-calculator.html" class="nav-calc rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">EMI calculator</a>
       <a href="about.html" class="nav-about rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">About us</a>
       <a href="contact.html" class="nav-contact rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">Contact</a>
     </nav>
     <div class="flex items-center gap-3">
-      <a href="contact.html" class="hidden text-[15px] font-semibold text-navy-900 md:block">Track enquiry</a>
+      <a href="contact.html" class="hidden text-[15px] font-semibold text-navy-900 hover:text-teal-700 md:block">Track enquiry</a>
       <a href="contact.html" class="btn-gold hidden !py-3 sm:inline-flex">Enquire now</a>
-      <button class="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 lg:hidden" aria-label="Menu"><svg class="h-5 w-5 text-navy-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <button type="button" data-menu-btn aria-controls="mobile-menu" aria-expanded="false" class="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 lg:hidden" aria-label="Open menu"><svg aria-hidden="true" class="h-5 w-5 text-navy-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
+  <nav id="mobile-menu" aria-label="Main" hidden class="border-t border-slate-200 bg-white lg:hidden">
+    <div class="container-x space-y-1 py-4">
+      <a href="index.html" aria-current="page" class="mnav-home block rounded-lg px-3 py-3 font-semibold text-navy-900 bg-navy-50 hover:bg-navy-50">Home</a>
+      <a href="loans.html" class="mnav-loans block rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-navy-50">Loans</a>
+      <a href="emi-calculator.html" class="mnav-calc block rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-navy-50">EMI calculator</a>
+      <a href="about.html" class="mnav-about block rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-navy-50">About us</a>
+      <a href="contact.html" class="mnav-contact block rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-navy-50">Contact</a>
+      <a href="contact.html" class="btn-gold mt-3 w-full">Enquire now</a>
+      <p class="px-3 pt-3 text-sm text-slate-600">Call us: <span class="ph">+91 XXXXX XXXXX</span></p>
+    </div>
+  </nav>
 </header>
 
-<main>
+<main id="main">
 <!-- HERO -->
 <section class="relative overflow-hidden bg-navy-900">
   <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_60%_at_80%_20%,rgba(52,211,166,.14),transparent_60%),radial-gradient(50%_50%_at_10%_90%,rgba(240,195,94,.10),transparent_60%)]"></div>
@@ -47,18 +69,18 @@
       <span class="eyebrow-dark"><span class="h-1.5 w-1.5 rounded-full bg-teal-400"></span>EMI consolidation made simple</span>
       <h1 class="mt-6 font-display text-5xl font-bold leading-[1.04] tracking-tight text-white md:text-[68px]">Many EMIs.<br/><span class="text-gold-400">One</span> simple payment.</h1>
       <p class="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">Juggling personal loans, credit card dues and app loans on different dates? EMISetu brings them together into one loan with one EMI and one due date, so you can plan your month with confidence.</p>
-      <div class="mt-9 flex flex-wrap gap-4"><a href="emi-calculator.html" class="btn-gold">Check how much you can save <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contact.html" class="btn-ghost-dark">Talk to an advisor</a></div>
+      <div class="mt-9 flex flex-wrap gap-4"><a href="emi-calculator.html" class="btn-gold">See what one EMI could free up <svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contact.html" class="btn-ghost-dark">Talk to an advisor</a></div>
       <ul class="mt-10 grid max-w-xl grid-cols-1 gap-3 text-[15px] text-slate-300 sm:grid-cols-3">
-        <li class="flex items-center gap-2"><svg class="h-5 w-5 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="m5 12 5 5 9-10"/></svg>No upfront fees</li>
-        <li class="flex items-center gap-2"><svg class="h-5 w-5 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="m5 12 5 5 9-10"/></svg>Clear, written terms</li>
-        <li class="flex items-center gap-2"><svg class="h-5 w-5 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="m5 12 5 5 9-10"/></svg>A real person to call</li>
+        <li class="flex items-center gap-2"><svg aria-hidden="true" class="h-5 w-5 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="m5 12 5 5 9-10"/></svg>No upfront fees</li>
+        <li class="flex items-center gap-2"><svg aria-hidden="true" class="h-5 w-5 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="m5 12 5 5 9-10"/></svg>Clear, written terms</li>
+        <li class="flex items-center gap-2"><svg aria-hidden="true" class="h-5 w-5 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="m5 12 5 5 9-10"/></svg>A real person to call</li>
       </ul>
     </div>
     <div class="lg:col-span-6">
       <div class="relative mx-auto max-w-lg">
         <div class="absolute -inset-4 rounded-[32px] bg-gradient-to-br from-teal-400/20 to-gold-400/10 blur-2xl"></div>
         <div class="relative rounded-3xl bg-white p-7 shadow-lift">
-          <div class="flex items-center justify-between"><p class="text-sm font-semibold text-slate-500">Your EMIs today</p><span class="rounded-full bg-red-50 px-2.5 py-1 text-xs font-semibold text-red-600">4 due dates</span></div>
+          <div class="flex items-center justify-between"><p class="text-sm font-semibold text-slate-500">Your EMIs today</p><span class="rounded-full bg-red-50 px-2.5 py-1 text-xs font-semibold text-red-700">4 due dates</span></div>
           <ul class="mt-5 divide-y divide-slate-100">
             <li class="flex items-center justify-between py-3"><span class="flex items-center gap-3"><span class="flex h-9 w-9 items-center justify-center rounded-lg bg-navy-50 text-sm font-bold text-navy-700">PL</span><span><span class="block text-[15px] font-semibold text-navy-900">Personal loan</span><span class="text-xs text-slate-500">Due on the 3rd</span></span></span><span class="font-semibold text-navy-900">₹8,400</span></li>
             <li class="flex items-center justify-between py-3"><span class="flex items-center gap-3"><span class="flex h-9 w-9 items-center justify-center rounded-lg bg-navy-50 text-sm font-bold text-navy-700">CC</span><span><span class="block text-[15px] font-semibold text-navy-900">Credit card dues</span><span class="text-xs text-slate-500">Due on the 10th</span></span></span><span class="font-semibold text-navy-900">₹6,200</span></li>
@@ -66,12 +88,12 @@
             <li class="flex items-center justify-between py-3"><span class="flex items-center gap-3"><span class="flex h-9 w-9 items-center justify-center rounded-lg bg-navy-50 text-sm font-bold text-navy-700">AL</span><span><span class="block text-[15px] font-semibold text-navy-900">App-based loan</span><span class="text-xs text-slate-500">Due on the 22nd</span></span></span><span class="font-semibold text-navy-900">₹2,850</span></li>
           </ul>
           <div class="mt-2 flex items-center justify-between rounded-xl bg-slate-50 px-4 py-3"><span class="text-sm text-slate-600">Total every month</span><span class="text-lg font-bold text-navy-900">₹21,350</span></div>
-          <div class="my-5 flex items-center gap-3"><span class="h-px flex-1 bg-slate-200"></span><span class="flex h-9 w-9 items-center justify-center rounded-full bg-teal-400 text-navy-950"><svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span><span class="h-px flex-1 bg-slate-200"></span></div>
+          <div class="my-5 flex items-center gap-3"><span class="h-px flex-1 bg-slate-200"></span><span class="flex h-9 w-9 items-center justify-center rounded-full bg-teal-400 text-navy-950"><svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span><span class="h-px flex-1 bg-slate-200"></span></div>
           <div class="rounded-2xl bg-navy-900 p-5 text-white">
             <div class="flex items-center justify-between"><p class="text-sm text-slate-300">With EMISetu</p><span class="rounded-full bg-teal-400/15 px-2.5 py-1 text-xs font-semibold text-teal-300">1 due date</span></div>
-            <div class="mt-2 flex items-end justify-between"><p class="font-display text-4xl font-bold">₹14,867<span class="text-base font-medium text-slate-400"> /month</span></p><p class="text-right text-sm"><span class="block text-slate-400">You keep</span><span class="text-lg font-bold text-gold-400">₹6,483</span></p></div>
+            <div class="mt-2 flex items-end justify-between"><p class="font-display text-4xl font-bold">₹14,867<span class="text-base font-medium text-slate-400"> /month</span></p><p class="text-right text-sm"><span class="block text-slate-400">Frees up</span><span class="text-lg font-bold text-gold-400">₹6,483</span></p></div>
           </div>
-          <p class="mt-4 text-center text-xs text-slate-400">Illustration only. Your EMI depends on your profile and the lender's terms.</p>
+          <p class="mt-4 text-center text-xs text-slate-500">Illustration only: ₹4,35,000 at 14% p.a. over 36 months. A longer tenure can mean more total interest. Your EMI depends on your profile and the lender's terms.</p>
         </div>
       </div>
     </div>
@@ -81,10 +103,10 @@
 <!-- STRIP -->
 <section class="border-b border-slate-200 bg-white">
   <div class="container-x grid grid-cols-2 gap-6 py-8 md:grid-cols-4">
-    <div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 4.5 3.4 8.4 8 9 4.6-.6 8-4.5 8-9V6l-8-3Z"/></svg></span><div><p class="font-semibold text-navy-900">RBI-registered partners</p><p class="text-sm text-slate-500">Loans from <span class="ph">partner name</span></p></div></div>
-    <div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></span><div><p class="font-semibold text-navy-900">Quick decisions</p><p class="text-sm text-slate-500">Status updates at each step</p></div></div>
-    <div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12h6M9 16h6M7 3h7l5 5v13H7V3Z"/></svg></span><div><p class="font-semibold text-navy-900">Simple paperwork</p><p class="text-sm text-slate-500">KYC, income and loan statements</p></div></div>
-    <div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 1 0-8 0v4M6 11h12v10H6V11Z"/></svg></span><div><p class="font-semibold text-navy-900">Your data stays safe</p><p class="text-sm text-slate-500">Used only for your application</p></div></div>
+    <div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-700"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 4.5 3.4 8.4 8 9 4.6-.6 8-4.5 8-9V6l-8-3Z"/></svg></span><div><p class="font-semibold text-navy-900">RBI-registered partners</p><p class="text-sm text-slate-600">Loans from <span class="ph">partner name</span></p></div></div>
+    <div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-700"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg></span><div><p class="font-semibold text-navy-900">Quick decisions</p><p class="text-sm text-slate-600">Status updates at each step</p></div></div>
+    <div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-700"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12h6M9 16h6M7 3h7l5 5v13H7V3Z"/></svg></span><div><p class="font-semibold text-navy-900">Simple paperwork</p><p class="text-sm text-slate-600">KYC, income and loan statements</p></div></div>
+    <div class="flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-700"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 1 0-8 0v4M6 11h12v10H6V11Z"/></svg></span><div><p class="font-semibold text-navy-900">Your data stays safe</p><p class="text-sm text-slate-600">Used only for your application</p></div></div>
   </div>
 </section>
 
@@ -95,23 +117,23 @@
     <div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
       <article class="card relative overflow-hidden p-7 ring-2 ring-teal-400">
         <span class="absolute right-5 top-5 rounded-full bg-teal-400 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-navy-950">Most popular</span>
-        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy-900"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><path d="M3 6c4 0 5 6 9 6M3 18c4 0 5-6 9-6" stroke="#F0C35E" stroke-width="2"/><path d="M12 12h7" stroke="#34D3A6" stroke-width="2"/><circle cx="20" cy="12" r="1.8" fill="#34D3A6"/></svg></span>
+        <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-navy-900"><svg aria-hidden="true" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><path d="M3 6c4 0 5 6 9 6M3 18c4 0 5-6 9-6" stroke="#F0C35E" stroke-width="2"/><path d="M12 12h7" stroke="#34D3A6" stroke-width="2"/><circle cx="20" cy="12" r="1.8" fill="#34D3A6"/></svg></span>
         <h3 class="mt-6 text-xl font-bold text-navy-900">EMI consolidation loan</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Close several loans and card dues with one new loan and one monthly EMI.</p>
         <dl class="mt-6 space-y-2 border-t border-slate-100 pt-5 text-sm"><div class="flex justify-between"><dt class="text-slate-500">Interest from</dt><dd class="font-semibold text-navy-900"><span class="ph">__</span>% p.a.</dd></div><div class="flex justify-between"><dt class="text-slate-500">Tenure</dt><dd class="font-semibold text-navy-900"><span class="ph">__</span> to <span class="ph">__</span> months</dd></div></dl>
-        <a class="mt-6 inline-flex items-center gap-1.5 font-semibold text-teal-600">Learn more →</a>
+        <a href="loans.html#consolidation" class="mt-6 inline-flex items-center gap-1.5 font-semibold text-teal-700 hover:underline">Learn more<span class="sr-only"> about this loan</span> <span aria-hidden="true">→</span></a>
       </article>
-      <article class="card p-7"><span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/15 text-gold-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20 7H4v12h16V7ZM16 7V5H8v2M12 11v4M10 13h4"/></svg></span>
+      <article class="card p-7"><span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/15 text-gold-600"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M20 7H4v12h16V7ZM16 7V5H8v2M12 11v4M10 13h4"/></svg></span>
         <h3 class="mt-6 text-xl font-bold text-navy-900">Personal loan</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">For planned expenses like a wedding, education, travel or home repairs.</p>
         <dl class="mt-6 space-y-2 border-t border-slate-100 pt-5 text-sm"><div class="flex justify-between"><dt class="text-slate-500">Interest from</dt><dd class="font-semibold text-navy-900"><span class="ph">__</span>% p.a.</dd></div><div class="flex justify-between"><dt class="text-slate-500">Tenure</dt><dd class="font-semibold text-navy-900"><span class="ph">__</span> to <span class="ph">__</span> months</dd></div></dl>
-        <a class="mt-6 inline-flex items-center gap-1.5 font-semibold text-teal-600">Learn more →</a></article>
-      <article class="card p-7"><span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/15 text-gold-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 7h18v10H3V7ZM3 11h18M7 15h3"/></svg></span>
+        <a href="loans.html#personal" class="mt-6 inline-flex items-center gap-1.5 font-semibold text-teal-700 hover:underline">Learn more<span class="sr-only"> about this loan</span> <span aria-hidden="true">→</span></a></article>
+      <article class="card p-7"><span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/15 text-gold-600"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 7h18v10H3V7ZM3 11h18M7 15h3"/></svg></span>
         <h3 class="mt-6 text-xl font-bold text-navy-900">Credit card balance transfer</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Move costly card dues into a fixed EMI with a clear end date.</p>
         <dl class="mt-6 space-y-2 border-t border-slate-100 pt-5 text-sm"><div class="flex justify-between"><dt class="text-slate-500">Interest from</dt><dd class="font-semibold text-navy-900"><span class="ph">__</span>% p.a.</dd></div><div class="flex justify-between"><dt class="text-slate-500">Tenure</dt><dd class="font-semibold text-navy-900"><span class="ph">__</span> to <span class="ph">__</span> months</dd></div></dl>
-        <a class="mt-6 inline-flex items-center gap-1.5 font-semibold text-teal-600">Learn more →</a></article>
-      <article class="card p-7"><span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/15 text-gold-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span>
+        <a href="loans.html#balance-transfer" class="mt-6 inline-flex items-center gap-1.5 font-semibold text-teal-700 hover:underline">Learn more<span class="sr-only"> about this loan</span> <span aria-hidden="true">→</span></a></article>
+      <article class="card p-7"><span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gold-400/15 text-gold-600"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span>
         <h3 class="mt-6 text-xl font-bold text-navy-900">Top-up loan</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Already with us? Get extra funds on your current loan with a simple top-up.</p>
         <dl class="mt-6 space-y-2 border-t border-slate-100 pt-5 text-sm"><div class="flex justify-between"><dt class="text-slate-500">Interest from</dt><dd class="font-semibold text-navy-900"><span class="ph">__</span>% p.a.</dd></div><div class="flex justify-between"><dt class="text-slate-500">Tenure</dt><dd class="font-semibold text-navy-900"><span class="ph">__</span> to <span class="ph">__</span> months</dd></div></dl>
-        <a class="mt-6 inline-flex items-center gap-1.5 font-semibold text-teal-600">Learn more →</a></article>
+        <a href="loans.html#top-up" class="mt-6 inline-flex items-center gap-1.5 font-semibold text-teal-700 hover:underline">Learn more<span class="sr-only"> about this loan</span> <span aria-hidden="true">→</span></a></article>
     </div>
   </div>
 </section>
@@ -135,22 +157,22 @@
   <div class="container-x grid items-center gap-14 lg:grid-cols-12">
     <div class="lg:col-span-5"><span class="eyebrow">EMI calculator</span><h2 class="h2 mt-4">Know your EMI before you apply</h2><p class="lead mt-4">Move the sliders to see your monthly EMI, the total interest and the total you'll pay back.</p>
       <ul class="mt-8 space-y-4 text-[15px] text-slate-700">
-        <li class="flex gap-3"><span class="tick"><svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="4"><path d="m5 12 5 5 9-10"/></svg></span>Works for every loan we offer</li>
-        <li class="flex gap-3"><span class="tick"><svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="4"><path d="m5 12 5 5 9-10"/></svg></span>Uses the standard reducing-balance method</li>
-        <li class="flex gap-3"><span class="tick"><svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="4"><path d="m5 12 5 5 9-10"/></svg></span>No sign-up and no effect on your credit score</li>
+        <li class="flex gap-3"><span class="tick"><svg aria-hidden="true" class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="4"><path d="m5 12 5 5 9-10"/></svg></span>Works for every loan we offer</li>
+        <li class="flex gap-3"><span class="tick"><svg aria-hidden="true" class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="4"><path d="m5 12 5 5 9-10"/></svg></span>Uses the standard reducing-balance method</li>
+        <li class="flex gap-3"><span class="tick"><svg aria-hidden="true" class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="4"><path d="m5 12 5 5 9-10"/></svg></span>No sign-up and no effect on your credit score</li>
       </ul></div>
     <div class="lg:col-span-7"><div class="card overflow-hidden" data-calc>
   <div class="grid md:grid-cols-5">
-    <div class="space-y-8 p-8 md:col-span-3">
-      <div><div class="flex items-center justify-between"><label class="text-[15px] font-medium text-navy-800">Loan amount</label><span class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="p">₹5,00,000</span></div><input type="range" class="rng mt-4" min="50000" max="2500000" step="10000" value="500000" data-in="p"/><div class="mt-2 flex justify-between text-xs text-slate-400"><span>₹50K</span><span>₹25L</span></div></div>
-      <div><div class="flex items-center justify-between"><label class="text-[15px] font-medium text-navy-800">Interest rate (p.a.)</label><span class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="r">14%</span></div><input type="range" class="rng mt-4" min="8" max="30" step="0.5" value="14" data-in="r"/><div class="mt-2 flex justify-between text-xs text-slate-400"><span>8%</span><span>30%</span></div></div>
-      <div><div class="flex items-center justify-between"><label class="text-[15px] font-medium text-navy-800">Tenure</label><span class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="n">36 months</span></div><input type="range" class="rng mt-4" min="6" max="84" step="6" value="36" data-in="n"/><div class="mt-2 flex justify-between text-xs text-slate-400"><span>6 months</span><span>84 months</span></div></div>
+    <div class="space-y-8 p-6 sm:p-8 md:col-span-3">
+      <div><div class="flex items-center justify-between gap-4"><label for="calc-p" class="text-[15px] font-medium text-navy-800">Loan amount</label><output for="calc-p" class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="p">₹5,00,000</output></div><input id="calc-p" type="range" class="rng mt-4" min="50000" max="2500000" step="10000" value="500000" data-in="p"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>₹50K</span><span>₹25L</span></div></div>
+      <div><div class="flex items-center justify-between gap-4"><label for="calc-r" class="text-[15px] font-medium text-navy-800">Interest rate (p.a.)</label><output for="calc-r" class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="r">14%</output></div><input id="calc-r" type="range" class="rng mt-4" min="8" max="30" step="0.5" value="14" data-in="r"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>8%</span><span>30%</span></div></div>
+      <div><div class="flex items-center justify-between gap-4"><label for="calc-n" class="text-[15px] font-medium text-navy-800">Tenure</label><output for="calc-n" class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="n">36 months</output></div><input id="calc-n" type="range" class="rng mt-4" min="6" max="84" step="6" value="36" data-in="n"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>6 months</span><span>84 months</span></div></div>
     </div>
-    <div class="flex flex-col justify-between bg-navy-900 p-8 text-white md:col-span-2">
-      <div><p class="text-sm text-slate-300">Your monthly EMI</p><p class="mt-1 font-display text-[44px] font-bold leading-none" data-out="emi">₹17,089</p></div>
-      <div class="my-7 flex items-center gap-5"><div class="relative h-24 w-24 flex-none rounded-full" data-donut style="background:conic-gradient(#34D3A6 0 80%,#F0C35E 0)"><div class="absolute inset-[12px] rounded-full bg-navy-900"></div></div>
-        <ul class="space-y-3 text-sm"><li><span class="flex items-center gap-2 text-slate-300"><span class="h-2.5 w-2.5 rounded-full bg-teal-400"></span>Principal</span><span class="font-semibold" data-out="pp">₹5,00,000</span></li><li><span class="flex items-center gap-2 text-slate-300"><span class="h-2.5 w-2.5 rounded-full bg-gold-400"></span>Total interest</span><span class="font-semibold" data-out="ti">₹1,15,204</span></li></ul></div>
-      <div class="border-t border-white/10 pt-5"><div class="flex justify-between text-sm"><span class="text-slate-300">Total amount payable</span><span class="font-bold" data-out="tp">₹6,15,204</span></div><a href="contact.html" class="btn-gold mt-5 w-full">Apply for this loan</a></div>
+    <div class="flex flex-col justify-between bg-navy-900 p-6 text-white sm:p-8 md:col-span-2" aria-live="polite">
+      <div><p class="text-sm text-slate-300">Your monthly EMI</p><p class="mt-1 font-display text-[40px] font-bold leading-none sm:text-[44px]" data-out="emi">₹17,089</p></div>
+      <div class="my-7 flex items-center gap-5"><div aria-hidden="true" class="relative h-24 w-24 flex-none rounded-full" data-donut style="background:conic-gradient(#34D3A6 0 81%,#F0C35E 0)"><div class="absolute inset-[12px] rounded-full bg-navy-900"></div></div>
+        <ul class="space-y-3 text-sm"><li><span class="flex items-center gap-2 text-slate-300"><span class="h-2.5 w-2.5 rounded-full bg-teal-400"></span>Principal</span><span class="font-semibold" data-out="pp">₹5,00,000</span></li><li><span class="flex items-center gap-2 text-slate-300"><span class="h-2.5 w-2.5 rounded-full bg-gold-400"></span>Total interest</span><span class="font-semibold" data-out="ti">₹1,15,197</span></li></ul></div>
+      <div class="border-t border-white/10 pt-5"><div class="flex justify-between gap-4 text-sm"><span class="text-slate-300">Total amount payable</span><span class="font-bold" data-out="tp">₹6,15,197</span></div><p class="mt-2 text-xs text-slate-400">Before processing fees and other charges.</p><a href="contact.html" class="btn-gold mt-5 w-full">Apply for this loan</a></div>
     </div>
   </div>
 </div>
@@ -164,10 +186,10 @@
     <div class="lg:col-span-4"><span class="eyebrow">Why EMISetu</span><h2 class="h2 mt-4">Borrowing that respects you</h2><p class="lead mt-4">We built EMISetu for people who want honest answers and a lender they can reach.</p>
       <div class="mt-8 rounded-2xl border border-gold-400/40 bg-gold-400/10 p-6"><p class="text-sm font-semibold text-navy-900">Stay safe from loan fraud</p><p class="mt-2 text-sm leading-relaxed text-slate-700">We never ask for a fee before your loan is approved, and we never ask for your OTP or PIN on a call.</p></div></div>
     <div class="grid gap-6 sm:grid-cols-2 lg:col-span-8">
-      <div class="card p-7"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12h6M9 16h4M7 3h7l5 5v13H7V3Z"/></svg></span><h3 class="mt-5 text-lg font-bold text-navy-900">Every charge in writing</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">You get a key fact statement with the interest rate, fees and total cost before you sign.</p></div>
-      <div class="card p-7"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M8 7V3m8 4V3M4 11h16M5 5h14v16H5V5Z"/></svg></span><h3 class="mt-5 text-lg font-bold text-navy-900">One date to remember</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Pick an EMI date that suits your salary date, and get reminders before it.</p></div>
-      <div class="card p-7"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 5h18v12H8l-5 4V5Z"/></svg></span><h3 class="mt-5 text-lg font-bold text-navy-900">A real advisor</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Talk to a person who explains your options in Hindi, English or your regional language.</p></div>
-      <div class="card p-7"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-600"><svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2"/></svg></span><h3 class="mt-5 text-lg font-bold text-navy-900">Build a better credit score</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Paying one EMI on time, every month, is easier than tracking many.</p></div>
+      <div class="card p-7"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-700"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M9 12h6M9 16h4M7 3h7l5 5v13H7V3Z"/></svg></span><h3 class="mt-5 text-lg font-bold text-navy-900">Every charge in writing</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">You get a key fact statement with the interest rate, fees and total cost before you sign.</p></div>
+      <div class="card p-7"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-700"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M8 7V3m8 4V3M4 11h16M5 5h14v16H5V5Z"/></svg></span><h3 class="mt-5 text-lg font-bold text-navy-900">One date to remember</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Pick an EMI date that suits your salary date, and get reminders before it.</p></div>
+      <div class="card p-7"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-700"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 5h18v12H8l-5 4V5Z"/></svg></span><h3 class="mt-5 text-lg font-bold text-navy-900">A real advisor</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Talk to a person who explains your options in Hindi, English or your regional language.</p></div>
+      <div class="card p-7"><span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-400/10 text-teal-700"><svg aria-hidden="true" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2"/></svg></span><h3 class="mt-5 text-lg font-bold text-navy-900">Build a better credit score</h3><p class="mt-2 text-[15px] leading-relaxed text-slate-600">Paying one EMI on time, every month, is easier than tracking many.</p></div>
     </div>
   </div>
 </section>
@@ -177,9 +199,9 @@
   <div class="container-x">
     <div class="flex flex-wrap items-end justify-between gap-6"><div class="max-w-2xl"><span class="eyebrow-dark">Customer stories</span><h2 class="mt-4 font-display text-3xl font-bold tracking-tight text-white md:text-[42px] md:leading-[1.1]">What our customers say</h2></div><span class="rounded-full border border-dashed border-gold-400/60 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-gold-300">Sample reviews for design</span></div>
     <div class="mt-14 grid gap-6 md:grid-cols-3">
-      <figure class="rounded-2xl border border-white/10 bg-white/[.04] p-7"><div class="flex gap-1 text-gold-400">★★★★★</div><blockquote class="mt-5 text-[17px] leading-relaxed text-slate-200">"I had five EMIs on different dates. Now I pay one amount after my salary comes in, and I finally know where my money goes."</blockquote><figcaption class="mt-6 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-gold-400/20 font-semibold text-gold-300">AB</span><span><span class="block font-semibold text-white"><span class="ph-dark">Customer name</span></span><span class="text-sm text-slate-400">Salaried, Pune</span></span></figcaption></figure>
-      <figure class="rounded-2xl border border-white/10 bg-white/[.04] p-7"><div class="flex gap-1 text-gold-400">★★★★★</div><blockquote class="mt-5 text-[17px] leading-relaxed text-slate-200">"The advisor showed me the full cost before I agreed. No surprises later, and the old loans were closed for me."</blockquote><figcaption class="mt-6 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-teal-400/20 font-semibold text-teal-300">CD</span><span><span class="block font-semibold text-white"><span class="ph-dark">Customer name</span></span><span class="text-sm text-slate-400">Shop owner, Jaipur</span></span></figcaption></figure>
-      <figure class="rounded-2xl border border-white/10 bg-white/[.04] p-7"><div class="flex gap-1 text-gold-400">★★★★★</div><blockquote class="mt-5 text-[17px] leading-relaxed text-slate-200">"Moving my credit card dues into a fixed EMI gave me an end date. That alone took a lot of stress away."</blockquote><figcaption class="mt-6 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-gold-400/20 font-semibold text-gold-300">EF</span><span><span class="block font-semibold text-white"><span class="ph-dark">Customer name</span></span><span class="text-sm text-slate-400">IT professional, Bengaluru</span></span></figcaption></figure>
+      <figure class="rounded-2xl border border-white/10 bg-white/[.04] p-7"><div class="flex gap-1 text-gold-400" role="img" aria-label="Sample rating: 5 out of 5">★★★★★</div><blockquote class="mt-5 text-[17px] leading-relaxed text-slate-200">"I had five EMIs on different dates. Now I pay one amount after my salary comes in, and I finally know where my money goes."</blockquote><figcaption class="mt-6 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-gold-400/20 font-semibold text-gold-300">AB</span><span><span class="block font-semibold text-white"><span class="ph-dark">Customer name</span></span><span class="text-sm text-slate-400">Salaried, Pune</span></span></figcaption></figure>
+      <figure class="rounded-2xl border border-white/10 bg-white/[.04] p-7"><div class="flex gap-1 text-gold-400" role="img" aria-label="Sample rating: 5 out of 5">★★★★★</div><blockquote class="mt-5 text-[17px] leading-relaxed text-slate-200">"The advisor showed me the full cost before I agreed. No surprises later, and the old loans were closed for me."</blockquote><figcaption class="mt-6 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-teal-400/20 font-semibold text-teal-300">CD</span><span><span class="block font-semibold text-white"><span class="ph-dark">Customer name</span></span><span class="text-sm text-slate-400">Shop owner, Jaipur</span></span></figcaption></figure>
+      <figure class="rounded-2xl border border-white/10 bg-white/[.04] p-7"><div class="flex gap-1 text-gold-400" role="img" aria-label="Sample rating: 5 out of 5">★★★★★</div><blockquote class="mt-5 text-[17px] leading-relaxed text-slate-200">"Moving my credit card dues into a fixed EMI gave me an end date. That alone took a lot of stress away."</blockquote><figcaption class="mt-6 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-gold-400/20 font-semibold text-gold-300">EF</span><span><span class="block font-semibold text-white"><span class="ph-dark">Customer name</span></span><span class="text-sm text-slate-400">IT professional, Bengaluru</span></span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -187,13 +209,13 @@
 <!-- FAQ -->
 <section class="bg-white py-24">
   <div class="container-x grid gap-14 lg:grid-cols-12">
-    <div class="lg:col-span-4"><span class="eyebrow">FAQ</span><h2 class="h2 mt-4">Questions people ask us</h2><p class="lead mt-4">Can't find your answer? <a href="contact.html" class="font-semibold text-teal-600">Talk to us</a>.</p></div>
+    <div class="lg:col-span-4"><span class="eyebrow">FAQ</span><h2 class="h2 mt-4">Questions people ask us</h2><p class="lead mt-4">Can't find your answer? <a href="contact.html" class="link">Talk to us</a>.</p></div>
     <div class="space-y-4 lg:col-span-8">
-      <details open class="card p-6"><summary class="flex cursor-pointer list-none items-center justify-between text-lg font-semibold text-navy-900">What is EMI consolidation?<span class="text-2xl text-teal-500">−</span></summary><p class="mt-3 leading-relaxed text-slate-600">It means taking one new loan to close several existing loans or card dues. Instead of paying many EMIs on different dates, you pay one EMI on one date.</p></details>
-      <details class="card p-6"><summary class="flex cursor-pointer list-none items-center justify-between text-lg font-semibold text-navy-900">Who can apply?<span class="text-2xl text-teal-500">+</span></summary></details>
-      <details class="card p-6"><summary class="flex cursor-pointer list-none items-center justify-between text-lg font-semibold text-navy-900">Which documents do I need?<span class="text-2xl text-teal-500">+</span></summary></details>
-      <details class="card p-6"><summary class="flex cursor-pointer list-none items-center justify-between text-lg font-semibold text-navy-900">Will this affect my credit score?<span class="text-2xl text-teal-500">+</span></summary></details>
-      <details class="card p-6"><summary class="flex cursor-pointer list-none items-center justify-between text-lg font-semibold text-navy-900">Are there any charges before approval?<span class="text-2xl text-teal-500">+</span></summary></details>
+      <details open class="group card p-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-navy-900">What is EMI consolidation?<span aria-hidden="true" class="text-2xl text-teal-500 transition group-open:rotate-45">+</span></summary><p class="mt-3 leading-relaxed text-slate-600">It means taking one new loan to close several existing loans or card dues. Instead of paying many EMIs on different dates, you pay one EMI on one date.</p></details>
+      <details class="group card p-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-navy-900">Who can apply?<span aria-hidden="true" class="text-2xl text-teal-500 transition group-open:rotate-45">+</span></summary><p class="mt-3 leading-relaxed text-slate-600">Indian residents who are salaried or self-employed can apply. Age, minimum income and credit score limits are set by our lending partner: <span class="ph">age __ to __, income from ₹__</span>.</p></details>
+      <details class="group card p-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-navy-900">Which documents do I need?<span aria-hidden="true" class="text-2xl text-teal-500 transition group-open:rotate-45">+</span></summary><p class="mt-3 leading-relaxed text-slate-600">PAN and Aadhaar for KYC, your last 3 salary slips or 2 years of ITR, 6 months of bank statements, and statements of the loans you want to close.</p></details>
+      <details class="group card p-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-navy-900">Will this affect my credit score?<span aria-hidden="true" class="text-2xl text-teal-500 transition group-open:rotate-45">+</span></summary><p class="mt-3 leading-relaxed text-slate-600">Sending an enquiry does not affect your score. If you apply, the lender checks your credit report, which is recorded as an enquiry. Closing several loans and paying one EMI on time can help your score over time.</p></details>
+      <details class="group card p-6"><summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-navy-900">Are there any charges before approval?<span aria-hidden="true" class="text-2xl text-teal-500 transition group-open:rotate-45">+</span></summary><p class="mt-3 leading-relaxed text-slate-600">No. EMISetu never asks for a fee before your loan is approved. Any processing fee is shown in the key fact statement and is taken only from an approved loan.</p></details>
     </div>
   </div>
 </section>
@@ -205,11 +227,14 @@
       <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(50%_80%_at_100%_0%,rgba(52,211,166,.18),transparent_60%)]"></div>
       <div class="relative grid items-center gap-10 lg:grid-cols-2">
         <div><h2 class="font-display text-3xl font-bold tracking-tight text-white md:text-[42px] md:leading-[1.1]">Ready to make your month simpler?</h2><p class="mt-4 text-lg text-slate-300">Leave your details and an EMISetu advisor will call you back within one working day.</p></div>
-        <form class="grid gap-3 rounded-2xl bg-white p-6 sm:grid-cols-2">
-          <input class="field" placeholder="Full name"/><input class="field" placeholder="Mobile number"/>
-          <select class="field text-slate-500"><option>Loan type</option></select><input class="field" placeholder="City"/>
-          <button type="button" class="btn-gold sm:col-span-2">Request a call back</button>
-          <p class="text-xs text-slate-500 sm:col-span-2">By submitting, you agree to be contacted by EMISetu about your enquiry.</p>
+        <form data-enquiry novalidate class="grid gap-3 rounded-2xl bg-white p-6 sm:grid-cols-2" aria-label="Request a call back">
+          <div><label for="cb-name" class="sr-only">Full name</label><input id="cb-name" name="name" class="field" autocomplete="name" required placeholder="Full name"/></div>
+          <div><label for="cb-mobile" class="sr-only">Mobile number</label><input id="cb-mobile" name="mobile" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel-national" required class="field" placeholder="10-digit mobile number"/></div>
+          <div><label for="cb-loan" class="sr-only">Loan type</label><select id="cb-loan" name="loan" required class="field"><option value="">Loan type</option><option>EMI consolidation loan</option><option>Personal loan</option><option>Credit card balance transfer</option><option>Top-up loan</option></select></div>
+          <div><label for="cb-city" class="sr-only">City</label><input id="cb-city" name="city" class="field" autocomplete="address-level2" required placeholder="City"/></div>
+          <label class="flex gap-3 text-xs leading-relaxed text-slate-600 sm:col-span-2"><input type="checkbox" name="consent" required class="mt-0.5 h-4 w-4 flex-none accent-teal-600"/>I agree that EMISetu may call, SMS or email me about this enquiry, as set out in the privacy policy.</label>
+          <button type="submit" class="btn-gold sm:col-span-2">Request a call back</button>
+          <p data-form-msg tabindex="-1" hidden class="rounded-lg bg-teal-400/10 p-3 text-sm text-navy-900 sm:col-span-2"></p>
         </form>
       </div>
     </div>
@@ -219,26 +244,21 @@
 <footer class="bg-navy-950 text-slate-400">
   <div class="container-x grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12">
     <div class="lg:col-span-4">
-      <div class="flex items-center gap-3"><span class="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-800 ring-1 ring-white/10">
-  <svg viewBox="0 0 40 40" class="h-7 w-7" fill="none" stroke-linecap="round">
+      <div class="flex items-center gap-3"><span aria-hidden="true" class="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-800 ring-1 ring-white/10">
+  <svg focusable="false" viewBox="0 0 40 40" class="h-7 w-7" fill="none" stroke-linecap="round">
     <path d="M6 10c7 0 9 10 16 10M6 16c6 0 8 4 16 4M6 24c6 0 8-4 16-4M6 30c7 0 9-10 16-10" stroke="#F0C35E" stroke-width="2.6"/>
     <path d="M22 20h9" stroke="#34D3A6" stroke-width="2.6"/><circle cx="33" cy="20" r="3" fill="#34D3A6"/>
   </svg>
 </span>
 <span class="font-display text-[22px] font-bold text-white">EMISetu</span></div>
       <p class="mt-5 max-w-sm leading-relaxed">EMISetu is a bridge from many EMIs to one. We help you bring your loans together into a single, easier monthly payment.</p>
-      <div class="mt-6 flex gap-3">
-        <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-semibold text-slate-300">in</span>
-        <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-semibold text-slate-300">X</span>
-        <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-semibold text-slate-300">f</span>
-        <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-semibold text-slate-300">ig</span>
-      </div>
+      <p class="mt-6 text-sm">Social media links: <span class="ph-dark">LinkedIn, X, Facebook, Instagram pages</span></p>
     </div>
-    <div class="lg:col-span-2"><h4 class="text-sm font-semibold uppercase tracking-wider text-white">Loans</h4>
-      <ul class="mt-5 space-y-3"><li>EMI consolidation loan</li><li>Personal loan</li><li>Credit card balance transfer</li><li>Top-up loan</li></ul></div>
-    <div class="lg:col-span-2"><h4 class="text-sm font-semibold uppercase tracking-wider text-white">Company</h4>
-      <ul class="mt-5 space-y-3"><li>About us</li><li>EMI calculator</li><li>Contact</li><li>Grievance redressal</li><li>Fair practices code</li></ul></div>
-    <div class="lg:col-span-4"><h4 class="text-sm font-semibold uppercase tracking-wider text-white">Reach us</h4>
+    <div class="lg:col-span-2"><h2 class="text-sm font-semibold uppercase tracking-wider text-white">Loans</h2>
+      <ul class="mt-5 space-y-3"><li><a class="hover:text-white" href="loans.html#consolidation">EMI consolidation loan</a></li><li><a class="hover:text-white" href="loans.html#personal">Personal loan</a></li><li><a class="hover:text-white" href="loans.html#balance-transfer">Credit card balance transfer</a></li><li><a class="hover:text-white" href="loans.html#top-up">Top-up loan</a></li></ul></div>
+    <div class="lg:col-span-2"><h2 class="text-sm font-semibold uppercase tracking-wider text-white">Company</h2>
+      <ul class="mt-5 space-y-3"><li><a class="hover:text-white" href="about.html">About us</a></li><li><a class="hover:text-white" href="emi-calculator.html">EMI calculator</a></li><li><a class="hover:text-white" href="contact.html">Contact</a></li><li><a class="hover:text-white" href="contact.html#grievance">Grievance redressal</a></li><li>Fair practices code <span class="ph-dark">page to add</span></li></ul></div>
+    <div class="lg:col-span-4"><h2 class="text-sm font-semibold uppercase tracking-wider text-white">Reach us</h2>
       <ul class="mt-5 space-y-3">
         <li>Phone: <span class="ph-dark">+91 XXXXX XXXXX</span></li>
         <li>Email: <span class="ph-dark">support@emisetu.in</span></li>
@@ -249,28 +269,12 @@
   <div class="border-t border-white/10">
     <div class="container-x space-y-3 py-8 text-[13px] leading-relaxed">
       <p><span class="ph-dark">Legal company name</span> · CIN: <span class="ph-dark">CIN number</span> · Loans are given by our lending partner <span class="ph-dark">RBI-registered bank / NBFC name and registration no.</span></p>
-      <p>Grievance officer: <span class="ph-dark">Name, email, phone</span>. EMISetu does not ask for any payment before a loan is approved. Loan approval, interest rate and fees depend on the lender's assessment.</p>
-      <div class="flex flex-wrap items-center justify-between gap-4 pt-2"><p>© 2026 EMISetu. All rights reserved.</p><p class="flex gap-6"><span>Privacy policy</span><span>Terms of use</span><span>Interest rate policy</span></p></div>
+      <p>Grievance officer: <span class="ph-dark">Name, email, phone</span>. If your complaint is not resolved within 30 days, you can approach the RBI Integrated Ombudsman at cms.rbi.org.in. EMISetu does not ask for any payment before a loan is approved. Loan approval, interest rate and fees depend on the lender's assessment.</p>
+      <div class="flex flex-wrap items-center justify-between gap-4 pt-2"><p>© 2026 EMISetu. All rights reserved.</p><p class="flex flex-wrap gap-x-6 gap-y-2">Pages to add: <span class="ph-dark">Privacy policy</span><span class="ph-dark">Terms of use</span><span class="ph-dark">Interest rate policy</span><span class="ph-dark">List of lending partners</span></p></div>
     </div>
   </div>
 </footer>
 
-
-<script>
-document.querySelectorAll('[data-calc]').forEach(function(c){
-  var f=function(x){return '₹'+Math.round(x).toLocaleString('en-IN')};
-  var g=function(k){return c.querySelector('[data-in="'+k+'"]')};
-  var o=function(k,v){var e=c.querySelector('[data-out="'+k+'"]'); if(e) e.textContent=v};
-  function run(){var p=+g('p').value,r=+g('r').value/1200,n=+g('n').value;
-    var emi=p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1),tp=emi*n,ti=tp-p;
-    o('p',f(p));o('r',g('r').value+'%');o('n',n+' months');o('emi',f(emi));o('pp',f(p));o('ti',f(ti));o('tp',f(tp));
-    var d=c.querySelector('[data-donut]'); if(d) d.style.background='conic-gradient(#34D3A6 0 '+(p/tp*100)+'%,#F0C35E 0)';
-    c.querySelectorAll('input[type=range]').forEach(function(i){var pc=(i.value-i.min)/(i.max-i.min)*100;i.style.background='linear-gradient(90deg,#17B88C '+pc+'%,#E2E8F0 '+pc+'%)'});
-    var t=document.querySelector('[data-sched]'); if(t){var bal=p,rows='',y=0;for(var m=1;m<=n;m++){var it=bal*r,pr=emi-it;bal-=pr; if(m%12===0||m===n){y++;rows+='<tr class="border-t border-slate-100"><td class="py-3 pl-6 font-medium text-navy-900">Year '+y+'</td><td class="py-3">'+f(emi*(m%12===0?12:m%12))+'</td><td class="py-3 text-slate-600">'+f(Math.max(bal,0))+'</td></tr>'}} t.innerHTML=rows;}
-  }
-  c.querySelectorAll('input').forEach(function(i){i.addEventListener('input',run)}); run();
-});
-</script>
 
 </body>
 </html>
