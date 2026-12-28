@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="assets/app.css"/>
 <script src="assets/app.js" defer></script>
 </head>
-<body class="bg-white font-sans text-slate-800 antialiased">
+<body class="bg-white pb-20 font-sans text-slate-800 antialiased lg:pb-0">
 <a href="#main" class="skip-link">Skip to main content</a>
 <div role="region" aria-label="Safety notice" class="bg-navy-950 text-[13px] text-slate-300">
   <div class="container-x flex min-h-10 items-center justify-between gap-4 py-2">
@@ -42,7 +42,7 @@
       <a href="contact.html" class="nav-contact rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">Contact</a>
     </nav>
     <div class="flex items-center gap-3">
-      <a href="contact.html" class="hidden text-[15px] font-semibold text-navy-900 hover:text-teal-700 md:block">Track enquiry</a>
+      <a href="contact.html#talk-to-us" class="hidden text-[15px] font-semibold text-navy-900 hover:text-teal-700 md:block">Call us</a>
       <a href="contact.html" class="btn-gold hidden !py-3 sm:inline-flex">Enquire now</a>
       <button type="button" data-menu-btn aria-controls="mobile-menu" aria-expanded="false" class="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 lg:hidden" aria-label="Open menu"><svg aria-hidden="true" class="h-5 w-5 text-navy-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
@@ -75,22 +75,22 @@
     <div class="-mt-32 relative"><div class="card overflow-hidden" data-calc>
   <div class="grid md:grid-cols-5">
     <div class="space-y-8 p-6 sm:p-8 md:col-span-3">
-      <div><div class="flex items-center justify-between gap-4"><label for="calc-p" class="text-[15px] font-medium text-navy-800">Loan amount</label><output for="calc-p" class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="p">₹5,00,000</output></div><input id="calc-p" type="range" class="rng mt-4" min="50000" max="2500000" step="10000" value="500000" data-in="p"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>₹50K</span><span>₹25L</span></div></div>
-      <div><div class="flex items-center justify-between gap-4"><label for="calc-r" class="text-[15px] font-medium text-navy-800">Interest rate (p.a.)</label><output for="calc-r" class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="r">14%</output></div><input id="calc-r" type="range" class="rng mt-4" min="8" max="30" step="0.5" value="14" data-in="r"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>8%</span><span>30%</span></div></div>
-      <div><div class="flex items-center justify-between gap-4"><label for="calc-n" class="text-[15px] font-medium text-navy-800">Tenure</label><output for="calc-n" class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="n">36 months</output></div><input id="calc-n" type="range" class="rng mt-4" min="6" max="84" step="6" value="36" data-in="n"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>6 months</span><span>84 months</span></div></div>
+      <div><div class="flex items-center justify-between gap-4"><label for="calc-p" class="text-[15px] font-medium text-navy-800">Loan amount</label><span class="flex items-center gap-1 text-slate-600">₹<input type="text" inputmode="numeric" class="num-box" data-box="p" value="5,00,000" aria-label="Loan amount in rupees"/></span></div><input id="calc-p" type="range" class="rng mt-4" min="50000" max="2500000" step="5000" value="500000" data-in="p"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>₹50K</span><span>₹25L</span></div></div>
+      <div><div class="flex items-center justify-between gap-4"><label for="calc-r" class="text-[15px] font-medium text-navy-800">Interest rate (p.a.)</label><span class="flex items-center gap-1 text-slate-600"><input type="text" inputmode="decimal" class="num-box !w-20" data-box="r" value="14" aria-label="Interest rate, percent a year"/>%</span></div><input id="calc-r" type="range" class="rng mt-4" min="8" max="30" step="0.5" value="14" data-in="r"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>8%</span><span>30%</span></div></div>
+      <div><div class="flex items-center justify-between gap-4"><label for="calc-n" class="text-[15px] font-medium text-navy-800">Tenure</label><span class="flex items-center gap-1 text-slate-600"><input type="text" inputmode="numeric" class="num-box !w-20" data-box="n" value="36" aria-label="Tenure in months"/>months</span></div><input id="calc-n" type="range" class="rng mt-4" min="6" max="84" step="1" value="36" data-in="n"/><div class="mt-2 flex justify-between text-xs text-slate-500" aria-hidden="true"><span>6 months</span><span>84 months</span></div></div>
     </div>
     <div class="flex flex-col justify-between bg-navy-900 p-6 text-white sm:p-8 md:col-span-2" aria-live="polite">
       <div><p class="text-sm text-slate-300">Your monthly EMI</p><p class="mt-1 font-display text-[40px] font-bold leading-none sm:text-[44px]" data-out="emi">₹17,089</p></div>
       <div class="my-7 flex items-center gap-5"><div aria-hidden="true" class="relative h-24 w-24 flex-none rounded-full" data-donut style="background:conic-gradient(#34D3A6 0 81%,#F0C35E 0)"><div class="absolute inset-[12px] rounded-full bg-navy-900"></div></div>
         <ul class="space-y-3 text-sm"><li><span class="flex items-center gap-2 text-slate-300"><span class="h-2.5 w-2.5 rounded-full bg-teal-400"></span>Principal</span><span class="font-semibold" data-out="pp">₹5,00,000</span></li><li><span class="flex items-center gap-2 text-slate-300"><span class="h-2.5 w-2.5 rounded-full bg-gold-400"></span>Total interest</span><span class="font-semibold" data-out="ti">₹1,15,197</span></li></ul></div>
-      <div class="border-t border-white/10 pt-5"><div class="flex justify-between gap-4 text-sm"><span class="text-slate-300">Total amount payable</span><span class="font-bold" data-out="tp">₹6,15,197</span></div><p class="mt-2 text-xs text-slate-400">Before processing fees and other charges.</p><a href="contact.html" class="btn-gold mt-5 w-full">Apply for this loan</a></div>
+      <div class="border-t border-white/10 pt-5"><div class="flex justify-between gap-4 text-sm"><span class="text-slate-300">Total amount payable</span><span class="font-bold" data-out="tp">₹6,15,197</span></div><p class="mt-2 text-xs text-slate-400">Before processing fees and other charges.</p><a href="contact.html" data-apply class="btn-gold mt-5 w-full">Apply for this loan</a></div>
     </div>
   </div>
 </div>
 </div>
     <div class="mt-8 grid gap-6 lg:grid-cols-3">
       <div class="card relative overflow-x-auto lg:col-span-2"><div class="flex items-center justify-between px-6 py-5"><h2 class="text-lg font-bold text-navy-900">Year-by-year repayment</h2><span class="text-sm text-slate-600">Reducing balance</span></div>
-        <table class="w-full min-w-[480px] text-left text-[15px]"><caption class="sr-only">Principal and interest paid each year, and the balance left</caption><thead class="bg-slate-50 text-sm text-slate-600"><tr><th scope="col" class="py-3 pl-6 font-semibold">Year</th><th scope="col" class="py-3 font-semibold">Principal paid</th><th scope="col" class="py-3 font-semibold">Interest paid</th><th scope="col" class="py-3 pr-6 font-semibold">Balance left</th></tr></thead><tbody data-sched></tbody></table><noscript><p class="px-6 py-4 text-sm text-slate-600">Turn on JavaScript to see the repayment schedule.</p></noscript></div>
+        <table class="w-full text-left text-sm sm:text-[15px]"><caption class="sr-only">Principal and interest paid each year, and the balance left</caption><thead class="bg-slate-50 text-sm text-slate-600"><tr><th scope="col" class="py-3 pl-4 font-semibold sm:pl-6">Year</th><th scope="col" class="py-3 pr-2 font-semibold">Principal</th><th scope="col" class="py-3 pr-2 font-semibold">Interest</th><th scope="col" class="py-3 pr-4 font-semibold sm:pr-6">Balance left</th></tr></thead><tbody data-sched></tbody></table><noscript><p class="px-6 py-4 text-sm text-slate-600">Turn on JavaScript to see the repayment schedule.</p></noscript></div>
       <div class="card p-7"><h2 class="text-lg font-bold text-navy-900">How the EMI is worked out</h2><p class="mt-3 text-[15px] leading-relaxed text-slate-600">EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</p>
         <ul class="mt-5 space-y-2 text-sm text-slate-600"><li><b class="text-navy-900">P</b> is the loan amount</li><li><b class="text-navy-900">r</b> is the monthly interest rate (annual rate ÷ 12 ÷ 100)</li><li><b class="text-navy-900">n</b> is the number of monthly EMIs</li></ul>
         <p class="mt-5 rounded-xl bg-gold-400/10 p-4 text-sm text-slate-700">Results are estimates. Your final EMI depends on the rate and fees in your loan offer.</p></div>
@@ -121,7 +121,7 @@
           </div>
           <div class="mt-7"><p class="text-sm text-slate-300" data-c="freeLabel">You could free up every month</p><p class="mt-1 font-display text-5xl font-bold text-gold-400" data-c="free">₹6,483</p></div>
           <div class="mt-6 space-y-3 text-sm"><div class="flex justify-between"><span class="text-slate-400">Total to consolidate</span><span class="font-semibold" data-c="total">₹4,35,000</span></div><div class="flex justify-between"><span class="text-slate-400">Example rate and tenure</span><span class="font-semibold">14% · 36 months</span></div></div>
-          <a href="contact.html" class="btn-gold mt-8 w-full">Get my exact offer</a>
+          <a href="contact.html?loan=EMI+consolidation+loan" data-offer class="btn-gold mt-8 w-full">Get my exact offer</a>
           <p class="mt-4 text-xs text-slate-400">Illustration only, before fees. A longer tenure can lower your EMI but may raise the total interest you pay.</p>
         </div>
       </div>
@@ -162,6 +162,9 @@
     </div>
   </div>
 </footer>
+<div class="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 px-4 py-3 backdrop-blur lg:hidden" role="region" aria-label="Quick actions">
+  <div class="mx-auto flex max-w-md gap-3"><a href="contact.html#talk-to-us" class="btn-navy flex-1 !py-3"><svg aria-hidden="true" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>Call us</a><a href="contact.html" class="btn-gold flex-1 !py-3">Enquire now</a></div>
+</div>
 
 
 </body>
