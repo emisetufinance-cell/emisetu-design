@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>EMI calculator · EMISetu</title>
+<link rel="stylesheet" href="assets/app.css"/>
+</head>
+<body class="bg-white font-sans text-slate-800 antialiased">
+<!--active:calc--><!--title:EMI calculator · EMISetu-->
+<div class="bg-navy-950 text-[13px] text-slate-300">
+  <div class="container-x flex h-10 items-center justify-between">
+    <p class="flex items-center gap-2"><svg class="h-4 w-4 text-gold-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 1.9 2.5 5v5c0 4.3 3.2 8.3 7.5 9.1 4.3-.8 7.5-4.8 7.5-9.1V5L10 1.9Zm3.4 6.3-4.2 4.6-2.6-2.4 1-1.1 1.5 1.4 3.2-3.5 1.1 1Z" clip-rule="evenodd"/></svg>EMISetu never asks for an upfront fee to approve a loan. Report anyone who does.</p>
+    <div class="hidden items-center gap-6 md:flex"><span>Call us: <span class="ph-dark">+91 XXXXX XXXXX</span></span><span>Mon–Sat, 10 AM – 7 PM</span></div>
+  </div>
+</div>
+<header class="sticky top-0 z-30 border-b border-slate-200/70 bg-white/95 backdrop-blur">
+  <div class="container-x flex h-[76px] items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3"><span class="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-800 ring-1 ring-white/10">
+  <svg viewBox="0 0 40 40" class="h-7 w-7" fill="none" stroke-linecap="round">
+    <path d="M6 10c7 0 9 10 16 10M6 16c6 0 8 4 16 4M6 24c6 0 8-4 16-4M6 30c7 0 9-10 16-10" stroke="#F0C35E" stroke-width="2.6"/>
+    <path d="M22 20h9" stroke="#34D3A6" stroke-width="2.6"/><circle cx="33" cy="20" r="3" fill="#34D3A6"/>
+  </svg>
+</span>
+<span class="font-display text-[22px] font-bold tracking-tight text-navy-900">EMISetu</span></a>
+    <nav class="hidden items-center gap-1 lg:flex">
+      <a href="index.html" class="nav-home rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">Home</a>
+      <a href="loans.html" class="nav-loans rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">Loans</a>
+      <a href="emi-calculator.html" class="nav-calc rounded-lg px-4 py-2 text-[15px] font-semibold text-navy-900 bg-navy-50 hover:text-navy-900">EMI calculator</a>
+      <a href="about.html" class="nav-about rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">About us</a>
+      <a href="contact.html" class="nav-contact rounded-lg px-4 py-2 text-[15px] font-medium text-slate-600 hover:text-navy-900">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="contact.html" class="hidden text-[15px] font-semibold text-navy-900 md:block">Track enquiry</a>
+      <a href="contact.html" class="btn-gold hidden !py-3 sm:inline-flex">Enquire now</a>
+      <button class="flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 lg:hidden" aria-label="Menu"><svg class="h-5 w-5 text-navy-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="relative overflow-hidden bg-navy-900">
+  <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(50%_80%_at_90%_10%,rgba(240,195,94,.12),transparent_60%)]"></div>
+  <div class="container-x relative py-20">
+    <p class="text-sm text-slate-400">Home <span class="mx-2">/</span> <span class="text-slate-200">EMI calculator</span></p>
+    <h1 class="mt-5 max-w-3xl font-display text-5xl font-bold leading-[1.05] tracking-tight text-white md:text-6xl">Plan your EMI with <span class="text-gold-400">confidence</span></h1>
+    <p class="mt-5 max-w-2xl text-lg leading-relaxed text-slate-300">Work out your monthly EMI in seconds, or see how much you could free up each month by bringing your loans together.</p>
+  </div>
+</section>
+
+<section class="bg-navy-50 py-20">
+  <div class="container-x">
+    <div class="-mt-32 relative"><div class="card overflow-hidden" data-calc>
+  <div class="grid md:grid-cols-5">
+    <div class="space-y-8 p-8 md:col-span-3">
+      <div><div class="flex items-center justify-between"><label class="text-[15px] font-medium text-navy-800">Loan amount</label><span class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="p">₹5,00,000</span></div><input type="range" class="rng mt-4" min="50000" max="2500000" step="10000" value="500000" data-in="p"/><div class="mt-2 flex justify-between text-xs text-slate-400"><span>₹50K</span><span>₹25L</span></div></div>
+      <div><div class="flex items-center justify-between"><label class="text-[15px] font-medium text-navy-800">Interest rate (p.a.)</label><span class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="r">14%</span></div><input type="range" class="rng mt-4" min="8" max="30" step="0.5" value="14" data-in="r"/><div class="mt-2 flex justify-between text-xs text-slate-400"><span>8%</span><span>30%</span></div></div>
+      <div><div class="flex items-center justify-between"><label class="text-[15px] font-medium text-navy-800">Tenure</label><span class="rounded-lg bg-navy-50 px-3 py-1.5 font-semibold text-navy-900" data-out="n">36 months</span></div><input type="range" class="rng mt-4" min="6" max="84" step="6" value="36" data-in="n"/><div class="mt-2 flex justify-between text-xs text-slate-400"><span>6 months</span><span>84 months</span></div></div>
+    </div>
+    <div class="flex flex-col justify-between bg-navy-900 p-8 text-white md:col-span-2">
+      <div><p class="text-sm text-slate-300">Your monthly EMI</p><p class="mt-1 font-display text-[44px] font-bold leading-none" data-out="emi">₹17,089</p></div>
+      <div class="my-7 flex items-center gap-5"><div class="relative h-24 w-24 flex-none rounded-full" data-donut style="background:conic-gradient(#34D3A6 0 80%,#F0C35E 0)"><div class="absolute inset-[12px] rounded-full bg-navy-900"></div></div>
+        <ul class="space-y-3 text-sm"><li><span class="flex items-center gap-2 text-slate-300"><span class="h-2.5 w-2.5 rounded-full bg-teal-400"></span>Principal</span><span class="font-semibold" data-out="pp">₹5,00,000</span></li><li><span class="flex items-center gap-2 text-slate-300"><span class="h-2.5 w-2.5 rounded-full bg-gold-400"></span>Total interest</span><span class="font-semibold" data-out="ti">₹1,15,204</span></li></ul></div>
+      <div class="border-t border-white/10 pt-5"><div class="flex justify-between text-sm"><span class="text-slate-300">Total amount payable</span><span class="font-bold" data-out="tp">₹6,15,204</span></div><a href="contact.html" class="btn-gold mt-5 w-full">Apply for this loan</a></div>
+    </div>
+  </div>
+</div>
+</div>
+    <div class="mt-8 grid gap-6 lg:grid-cols-3">
+      <div class="card overflow-hidden lg:col-span-2"><div class="flex items-center justify-between px-6 py-5"><h3 class="text-lg font-bold text-navy-900">Year-by-year repayment</h3><span class="text-sm text-slate-500">Reducing balance</span></div>
+        <table class="w-full text-left text-[15px]"><thead class="bg-slate-50 text-sm text-slate-500"><tr><th class="py-3 pl-6 font-semibold">Year</th><th class="py-3 font-semibold">EMIs paid</th><th class="py-3 font-semibold">Balance left</th></tr></thead><tbody data-sched></tbody></table></div>
+      <div class="card p-7"><h3 class="text-lg font-bold text-navy-900">How the EMI is worked out</h3><p class="mt-3 text-[15px] leading-relaxed text-slate-600">EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</p>
+        <ul class="mt-5 space-y-2 text-sm text-slate-600"><li><b class="text-navy-900">P</b> is the loan amount</li><li><b class="text-navy-900">r</b> is the monthly interest rate (annual rate ÷ 12 ÷ 100)</li><li><b class="text-navy-900">n</b> is the number of monthly EMIs</li></ul>
+        <p class="mt-5 rounded-xl bg-gold-400/10 p-4 text-sm text-slate-700">Results are estimates. Your final EMI depends on the rate and fees in your loan offer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white py-24">
+  <div class="container-x">
+    <div class="max-w-2xl"><span class="eyebrow">Consolidation savings</span><h2 class="h2 mt-4">See what one EMI could free up</h2><p class="lead mt-4">List the EMIs you pay today. We'll compare them with a single consolidated EMI.</p></div>
+    <div class="mt-12 grid gap-6 lg:grid-cols-12">
+      <div class="card p-7 lg:col-span-7">
+        <div class="grid grid-cols-12 gap-3 border-b border-slate-100 pb-3 text-xs font-semibold uppercase tracking-wider text-slate-400"><span class="col-span-5">Loan</span><span class="col-span-3">Balance left</span><span class="col-span-3">Monthly EMI</span><span></span></div>
+        <div class="space-y-3 pt-4">
+          <div class="grid grid-cols-12 items-center gap-3"><input class="field col-span-5" value="Personal loan"/><input class="field col-span-3" value="₹2,10,000"/><input class="field col-span-3" value="₹8,400"/><span class="text-center text-slate-300">✕</span></div>
+          <div class="grid grid-cols-12 items-center gap-3"><input class="field col-span-5" value="Credit card dues"/><input class="field col-span-3" value="₹1,20,000"/><input class="field col-span-3" value="₹6,200"/><span class="text-center text-slate-300">✕</span></div>
+          <div class="grid grid-cols-12 items-center gap-3"><input class="field col-span-5" value="Consumer durable loan"/><input class="field col-span-3" value="₹65,000"/><input class="field col-span-3" value="₹3,900"/><span class="text-center text-slate-300">✕</span></div>
+          <div class="grid grid-cols-12 items-center gap-3"><input class="field col-span-5" value="App-based loan"/><input class="field col-span-3" value="₹40,000"/><input class="field col-span-3" value="₹2,850"/><span class="text-center text-slate-300">✕</span></div>
+        </div>
+        <button class="mt-5 inline-flex items-center gap-2 rounded-xl border border-dashed border-slate-300 px-4 py-3 text-sm font-semibold text-navy-800">+ Add another loan</button>
+      </div>
+      <div class="lg:col-span-5">
+        <div class="h-full rounded-2xl bg-navy-900 p-8 text-white shadow-lift">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-xl bg-white/5 p-4"><p class="text-sm text-slate-400">You pay now</p><p class="mt-1 text-2xl font-bold">₹21,350</p><p class="text-xs text-slate-400">4 EMIs, 4 dates</p></div>
+            <div class="rounded-xl bg-teal-400/10 p-4 ring-1 ring-teal-400/30"><p class="text-sm text-teal-300">One EMI with us</p><p class="mt-1 text-2xl font-bold">₹14,867</p><p class="text-xs text-slate-400">1 EMI, 1 date</p></div>
+          </div>
+          <div class="mt-7"><p class="text-sm text-slate-300">You could free up every month</p><p class="mt-1 font-display text-5xl font-bold text-gold-400">₹6,483</p></div>
+          <div class="mt-6 space-y-3 text-sm"><div class="flex justify-between"><span class="text-slate-400">Total to consolidate</span><span class="font-semibold">₹4,35,000</span></div><div class="flex justify-between"><span class="text-slate-400">Example rate and tenure</span><span class="font-semibold">14% · 36 months</span></div></div>
+          <a href="contact.html" class="btn-gold mt-8 w-full">Get my exact offer</a>
+          <p class="mt-4 text-xs text-slate-400">Illustration only. A longer tenure can lower your EMI but may raise the total interest you pay.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="bg-navy-950 text-slate-400">
+  <div class="container-x grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12">
+    <div class="lg:col-span-4">
+      <div class="flex items-center gap-3"><span class="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-800 ring-1 ring-white/10">
+  <svg viewBox="0 0 40 40" class="h-7 w-7" fill="none" stroke-linecap="round">
+    <path d="M6 10c7 0 9 10 16 10M6 16c6 0 8 4 16 4M6 24c6 0 8-4 16-4M6 30c7 0 9-10 16-10" stroke="#F0C35E" stroke-width="2.6"/>
+    <path d="M22 20h9" stroke="#34D3A6" stroke-width="2.6"/><circle cx="33" cy="20" r="3" fill="#34D3A6"/>
+  </svg>
+</span>
+<span class="font-display text-[22px] font-bold text-white">EMISetu</span></div>
+      <p class="mt-5 max-w-sm leading-relaxed">EMISetu is a bridge from many EMIs to one. We help you bring your loans together into a single, easier monthly payment.</p>
+      <div class="mt-6 flex gap-3">
+        <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-semibold text-slate-300">in</span>
+        <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-semibold text-slate-300">X</span>
+        <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-semibold text-slate-300">f</span>
+        <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-sm font-semibold text-slate-300">ig</span>
+      </div>
+    </div>
+    <div class="lg:col-span-2"><h4 class="text-sm font-semibold uppercase tracking-wider text-white">Loans</h4>
+      <ul class="mt-5 space-y-3"><li>EMI consolidation loan</li><li>Personal loan</li><li>Credit card balance transfer</li><li>Top-up loan</li></ul></div>
+    <div class="lg:col-span-2"><h4 class="text-sm font-semibold uppercase tracking-wider text-white">Company</h4>
+      <ul class="mt-5 space-y-3"><li>About us</li><li>EMI calculator</li><li>Contact</li><li>Grievance redressal</li><li>Fair practices code</li></ul></div>
+    <div class="lg:col-span-4"><h4 class="text-sm font-semibold uppercase tracking-wider text-white">Reach us</h4>
+      <ul class="mt-5 space-y-3">
+        <li>Phone: <span class="ph-dark">+91 XXXXX XXXXX</span></li>
+        <li>Email: <span class="ph-dark">support@emisetu.in</span></li>
+        <li>Office: <span class="ph-dark">Registered office address</span></li>
+        <li>Hours: Monday to Saturday, 10 AM to 7 PM</li>
+      </ul></div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-x space-y-3 py-8 text-[13px] leading-relaxed">
+      <p><span class="ph-dark">Legal company name</span> · CIN: <span class="ph-dark">CIN number</span> · Loans are given by our lending partner <span class="ph-dark">RBI-registered bank / NBFC name and registration no.</span></p>
+      <p>Grievance officer: <span class="ph-dark">Name, email, phone</span>. EMISetu does not ask for any payment before a loan is approved. Loan approval, interest rate and fees depend on the lender's assessment.</p>
+      <div class="flex flex-wrap items-center justify-between gap-4 pt-2"><p>© 2026 EMISetu. All rights reserved.</p><p class="flex gap-6"><span>Privacy policy</span><span>Terms of use</span><span>Interest rate policy</span></p></div>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+document.querySelectorAll('[data-calc]').forEach(function(c){
+  var f=function(x){return '₹'+Math.round(x).toLocaleString('en-IN')};
+  var g=function(k){return c.querySelector('[data-in="'+k+'"]')};
+  var o=function(k,v){var e=c.querySelector('[data-out="'+k+'"]'); if(e) e.textContent=v};
+  function run(){var p=+g('p').value,r=+g('r').value/1200,n=+g('n').value;
+    var emi=p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1),tp=emi*n,ti=tp-p;
+    o('p',f(p));o('r',g('r').value+'%');o('n',n+' months');o('emi',f(emi));o('pp',f(p));o('ti',f(ti));o('tp',f(tp));
+    var d=c.querySelector('[data-donut]'); if(d) d.style.background='conic-gradient(#34D3A6 0 '+(p/tp*100)+'%,#F0C35E 0)';
+    c.querySelectorAll('input[type=range]').forEach(function(i){var pc=(i.value-i.min)/(i.max-i.min)*100;i.style.background='linear-gradient(90deg,#17B88C '+pc+'%,#E2E8F0 '+pc+'%)'});
+    var t=document.querySelector('[data-sched]'); if(t){var bal=p,rows='',y=0;for(var m=1;m<=n;m++){var it=bal*r,pr=emi-it;bal-=pr; if(m%12===0||m===n){y++;rows+='<tr class="border-t border-slate-100"><td class="py-3 pl-6 font-medium text-navy-900">Year '+y+'</td><td class="py-3">'+f(emi*(m%12===0?12:m%12))+'</td><td class="py-3 text-slate-600">'+f(Math.max(bal,0))+'</td></tr>'}} t.innerHTML=rows;}
+  }
+  c.querySelectorAll('input').forEach(function(i){i.addEventListener('input',run)}); run();
+});
+</script>
+
+</body>
+</html>
